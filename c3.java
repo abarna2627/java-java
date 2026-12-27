@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+class Codechef {
+
+        public static void displayLibraryInfo() {
+                Scanner scanner = new Scanner(System.in);
+        String libraryName = scanner.nextLine();
+        int numberOfBooks = scanner.nextInt();
+        scanner.nextLine();         String libraryAddress = scanner.nextLine();
+
+       System.out.println("Library Information");
+       System.out.println("Library Name: " + libraryName);
+       System.out.println("Number of Books: " + numberOfBooks);
+       System.out.println("Library Address: " + libraryAddress);
+
+    }
+
+    public static void main(String[] args) {
+                displayLibraryInfo();
+    }
+}
